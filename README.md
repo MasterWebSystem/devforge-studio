@@ -2,7 +2,7 @@
 
 Веб-приложение для digital-агентства: клиент может собрать нужные IT-услуги в интерактивную смету, выбрать срочный запуск и отправить заявку, а менеджер — отслеживать заказы и менять их статусы в CRM-панели.
 
-**Live Demo:** https://github.io
+**Live Demo:** https://masterwebsystem.github.io/devforge-studio/
 
 ## Архитектура и функционал
 - **Frontend (`client/`):** React, TypeScript, Vite, Tailwind CSS, Motion (анимации), Zod (валидация форм).
